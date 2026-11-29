@@ -19,6 +19,7 @@
     {"repo": "https://github.com/zeemoussa-dev/sb-plugins-cbo"},
     {"repo": "https://github.com/zeemoussa-dev/sb-plugins-connector-microsoft"},
     {"repo": "https://github.com/zeemoussa-dev/sb-plugins-connector-google"},
+    {"repo": "https://github.com/zeemoussa-dev/sb-plugins-connector-agentmail"},
     {"repo": "https://github.com/zeemoussa-dev/sb-plugins-connector-outlook-desktop"}
   ]
 }
