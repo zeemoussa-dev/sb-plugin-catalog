@@ -22,6 +22,7 @@
     {"repo": "https://github.com/zeemoussa-dev/sb-plugins-connector-agentmail"},
     {"repo": "https://github.com/zeemoussa-dev/sb-plugins-connector-linkedin"},
     {"repo": "https://github.com/zeemoussa-dev/sb-plugins-linkedin-advisor"},
+    {"repo": "https://github.com/zeemoussa-dev/sb-plugins-product-feedback"},
     {"repo": "https://github.com/zeemoussa-dev/sb-plugins-connector-outlook-desktop"}
   ]
 }
